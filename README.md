@@ -19,8 +19,8 @@
   "name": "Lonivxy",
   "role": "Vibe Coder",
   "status": "building things with AI, curiosity & vibes",
-  "languages": ["zh-CN", "en"],
-  "minecraft_ign": "NewbieL1314",
+  "languages": ["zh-CN", "en", "ja"],
+  "minecraft_ign": "lovxy",
   "vibes": {
     "aesthetic": "Love. Snow. Sakura.",
     "music": ["Lofi", "ACG", "Chill"],
@@ -77,10 +77,10 @@
 
 <p align="center">
   <a href="https://lovx.me/"><img src="https://img.shields.io/badge/Home-lovx.me-ec4899?style=for-the-badge" alt="Home" /></a>
-  <a href="https://zerune.cloud"><img src="https://img.shields.io/badge/Zerune-zerune.cloud-8b5cf6?style=for-the-badge" alt="Zerune" /></a>
+  <a href="https://zerune.cloud"><img src="https://img.shields.io/badge/SMP-zerune.cloud-8b5cf6?style=for-the-badge" alt="SMP" /></a>
   <a href="https://space.bilibili.com/591406440"><img src="https://img.shields.io/badge/Bilibili-Lonivxy-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
   <a href="https://discord.com/users/998833969183346708"><img src="https://img.shields.io/badge/Discord-lovxy-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://namemc.com/profile/NewbieL1314.1"><img src="https://img.shields.io/badge/Minecraft-NewbieL1314-62B47A?style=for-the-badge" alt="Minecraft" /></a>
+  <a href="https://namemc.com/profile/lovxy"><img src="https://img.shields.io/badge/Minecraft-lovxy-62B47A?style=for-the-badge" alt="Minecraft" /></a>
   <a href="mailto:newbiemx1314@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
